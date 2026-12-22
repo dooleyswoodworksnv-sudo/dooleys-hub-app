@@ -1,0 +1,39 @@
+PROJECT MANAGER   /   TRAINING GUIDE
+Tahoe and Florida training copies · Synthetic narration by Truman · ElevenLabs
+Sample entries and rates only. No live owner communication.
+
+00:00:00    01  Project files
+Open Project Manager with a training copy of your house. Check the project name before making any changes. Enter a project number you can recognize later. Save Project writes the job to a file. Keep a separate backup. Choose Load Project and reopen your copy to check the number.
+
+00:00:30    02  Drawing revisions
+Look under Drawings for the latest client review copy. Check the revision and sheet count before opening the PDF. Expand Permit requirement lookup. Select the state and reviewing authority. Enter the official source and the date you checked it. Record outstanding questions, then save the research with this project.
+
+00:01:00    03  Punch list and photos
+Rotate the Designer model to inspect the entry. Describe one item clearly, such as checking the entry trim. Assign a crew, tag the audit item and attach a photo. Choose the plus sign. The item now appears on the punch list. Mark it resolved after inspection. Reopen it if further work is needed.
+
+00:01:30    04  Build a schedule
+Start with Project Schedule on the Florida training house. Seed Residential Template adds seven linked phases to an empty schedule. Choose Add Task to include a separate walkthrough. Name it, then check that the end date follows the start. Set progress and status, then save to update the timeline.
+
+00:02:00    05  Inspections and files
+Open the walkthrough task and choose Add Requirement. Pick the inspection you want to track, such as rough framing. Expand the inspection and write down what needs another look. Record the actual result. A rejection still needs attention. Attach supporting evidence and save the task. This example uses a model image.
+
+00:02:30    06  Audit and evidence
+Open Audit Framework to review project risks. Choose a score for Building Finishes and review the risk description. Explain the score in the field notes. Attach a drawing and preview it to check the evidence. Use Add Element for another concern. Give it a unique identifier and name.
+
+00:03:00    07  Subcontractors
+Open Subcontractor and Compliance, then choose Add Subcontractor. Enter the company name and trade. Save the record. Expand the row to add contact information. Check the insurance and permit dates. An expired document needs follow up. Assign the crew to a scheduled task and attach its supporting documents.
+
+00:03:30    08  Allowances and actuals
+Review the Designer estimate. This training house uses sample rates. Sync to Allowances creates a budget row for each category. Add an allowance for entry finishes with a $1,200 budget. Enter $1,325 as the actual cost. The projected cost rises by $125.
+
+00:04:00    09  Change orders
+Choose New CO to record a change order. Describe the entry door upgrade and add $450. A pending change stays outside the projected total. Once you have approval, change the status to approved. Print a copy for signatures. Marking it paid counts the change only once.
+
+00:04:30    10  Progress draws
+Draw Schedule Breakdown uses the tasks from your schedule. Enter a sample base contract and check the projected cost. Change the percentage for site preparation to six. Adjust the foundation share to fourteen so the total remains 100%. Choose Draw Request and review the amounts before printing.
+
+00:05:00    11  Daily notes
+Open Daily Progress and Spatial Logs after your site visit. Use Add Daily Note to record what happened. Describe the work and identify who should follow up tomorrow. Choose Save Note to add it to the project. Check the dated diary entry. Review the note before sharing it with an owner.
+
+00:05:30    12  Photo gallery
+Upload a progress photo. Here we use a training model image. Select the photo and open Tag Phase. Choose a schedule phase, such as framing. Filter the gallery by phase to find the same photo again. Open the picture and add a note describing what to check on site.
