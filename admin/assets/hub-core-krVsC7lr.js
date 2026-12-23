@@ -1,0 +1,1 @@
+import{c as o}from"./supabase-CV3J0IHI.js";let n=null;function p(){return n||(n=o("https://mnwphkgrziboyudagzko.supabase.co","sb_publishable_J8ezCizFeOFRcO6JKO9tdA_eAQF3_l9",void 0)),n}export{p as g};
