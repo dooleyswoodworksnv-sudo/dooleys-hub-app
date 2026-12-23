@@ -1,24 +1,24 @@
 PROJECT MANAGER   /   TRAINING GUIDE
-Tahoe and Florida training copies · Synthetic narration by Truman · ElevenLabs
+Tahoe cabin training copy · Synthetic narration by Truman · ElevenLabs
 Sample entries and rates only. No live owner communication.
 
 00:00:00    01  Project files
 Open Project Manager with a training copy of your house. Check the project name before making any changes. Enter a project number you can recognize later. Save Project writes the job to a file. Keep a separate backup. Choose Load Project and reopen your copy to check the number.
 
 00:00:30    02  Drawing revisions
-Look under Drawings for the latest client review copy. Check the revision and sheet count before opening the PDF. Expand Permit requirement lookup. Select the state and reviewing authority. Enter the official source and the date you checked it. Record outstanding questions, then save the research with this project.
+In Plans and Permits, scroll to Drawings and find the latest client review. Check the revision and sheet count before opening the PDF. Expand Permit requirement lookup. Select the state and reviewing authority. Enter the official source and the date you checked it. Record outstanding questions, then save the research with this project.
 
 00:01:00    03  Punch list and photos
-Rotate the Designer model to inspect the entry. Describe one item clearly, such as checking the entry trim. Assign a crew, tag the audit item and attach a photo. Choose the plus sign. The item now appears on the punch list. Mark it resolved after inspection. Reopen it if further work is needed.
+In Field Operations, choose Show interactive model. Drag to turn the house. Describe one item clearly, such as checking the entry trim. Assign a crew, tag the audit item and attach a photo. Choose the plus sign. The item now appears on the punch list. Mark it resolved after inspection. Reopen it if further work is needed.
 
 00:01:30    04  Build a schedule
-Start with Project Schedule on the Florida training house. Seed Residential Template adds seven linked phases to an empty schedule. Choose Add Task to include a separate walkthrough. Name it, then check that the end date follows the start. Set progress and status, then save to update the timeline.
+Open Schedule in a training copy of the Tahoe cabin. Start with an empty schedule. Seed Residential Template adds seven linked phases to an empty schedule. Choose Add Task to include a separate walkthrough. Name it, then check that the end date follows the start. Set progress and status, then save to update the timeline.
 
 00:02:00    05  Inspections and files
 Open the walkthrough task and choose Add Requirement. Pick the inspection you want to track, such as rough framing. Expand the inspection and write down what needs another look. Record the actual result. A rejection still needs attention. Attach supporting evidence and save the task. This example uses a model image.
 
 00:02:30    06  Audit and evidence
-Open Audit Framework to review project risks. Choose a score for Building Finishes and review the risk description. Explain the score in the field notes. Attach a drawing and preview it to check the evidence. Use Add Element for another concern. Give it a unique identifier and name.
+On Overview, expand Advanced risk review to open the audit. Choose a score for Building Finishes and review the risk description. Explain the score in the field notes. Attach a drawing and preview it to check the evidence. Use Add Element for another concern. Give it a unique identifier and name.
 
 00:03:00    07  Subcontractors
 Open Subcontractor and Compliance, then choose Add Subcontractor. Enter the company name and trade. Save the record. Expand the row to add contact information. Check the insurance and permit dates. An expired document needs follow up. Assign the crew to a scheduled task and attach its supporting documents.
@@ -37,3 +37,6 @@ Open Daily Progress and Spatial Logs after your site visit. Use Add Daily Note t
 
 00:05:30    12  Photo gallery
 Upload a progress photo. Here we use a training model image. Select the photo and open Tag Phase. Choose a schedule phase, such as framing. Filter the gallery by phase to find the same photo again. Open the picture and add a note describing what to check on site.
+
+00:06:00    13  Virtual Jobsite
+Open Virtual Jobsite from Project Manager. In the Tahoe cabin, choose 2D Plan and find the front door. Switch to Dollhouse to see the rooms from above. In Framing, isolate the front wall and check the window openings. Choose Add pin to mark the exact stud that needs attention. For step-by-step help with pins, trade routing, clash detection and room markers, open Virtual Jobsite videos. Choose a lesson or turn on autoplay.
