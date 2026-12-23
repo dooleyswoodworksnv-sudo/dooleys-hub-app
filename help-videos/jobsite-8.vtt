@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.667 line:10%
+On the first floor, start a new route and choose Riser.
+
+00:00:03.667 --> 00:00:07.000 line:10%
+This practice waste stack connects two registered drawings.
+
+00:00:07.000 --> 00:00:08.833 line:10%
+Choose the destination sheet.
+
+00:00:08.833 --> 00:00:14.583 line:10%
+Check the start and end heights against the finished floor at each end, then place the stack on the plan.
+
+00:00:14.583 --> 00:00:18.917 line:10%
+Save the stack. Open Clashes and turn on Check all floors.
+
+00:00:18.917 --> 00:00:23.000 line:10%
+Look for conflicts at the upper penetration as well as the lower connection.
+
+00:00:23.000 --> 00:00:26.000 line:10%
+Find the first-floor duct and the upper electrical run.
+
+00:00:26.000 --> 00:00:30.500 line:10%
+Each can meet the stack even though the two horizontal runs are on different stories.
+
+00:00:30.500 --> 00:00:32.417 line:10%
+Inspect the floor member warning.
+
+00:00:32.417 --> 00:00:38.167 line:10%
+Use the sheet references to locate the crossing, then ask the responsible trades to review the opening.
+
+00:00:38.167 --> 00:00:42.917 line:10%
+Turn off Check all floors to narrow the review. Restore it before signing off.
+
+00:00:42.917 --> 00:00:45.440 line:10%
+A shorter list can mean a smaller search area.

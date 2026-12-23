@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.917 line:10%
+This practice PDF has a mechanical layer on page one and an electrical layer on page two.
+
+00:00:05.917 --> 00:00:09.000 line:10%
+Register each page against its own floor.
+
+00:00:09.000 --> 00:00:13.750 line:10%
+With the mechanical sheet aligned, choose Automatic routing and Find routes.
+
+00:00:13.750 --> 00:00:16.333 line:10%
+The highlighted path comes from the drawing layer.
+
+00:00:16.333 --> 00:00:22.083 line:10%
+Choose Edit highlighted path. Confirm the system and follow each bend back to the source.
+
+00:00:22.083 --> 00:00:25.000 line:10%
+Short lines can be symbols or dimension marks.
+
+00:00:25.000 --> 00:00:28.250 line:10%
+Enter the missing dimensions and elevation before saving.
+
+00:00:28.250 --> 00:00:32.083 line:10%
+A line on a flat drawing does not establish the installation height.
+
+00:00:32.083 --> 00:00:36.000 line:10%
+For a scanned sheet, try Follow a line between two points.
+
+00:00:36.000 --> 00:00:40.583 line:10%
+Pick two places on the same run and inspect the connected ink at every junction.
+
+00:00:40.583 --> 00:00:44.000 line:10%
+Switch to the upper floor and repeat with the electrical page.
+
+00:00:44.000 --> 00:00:47.360 line:10%
+Check the layer name and system before saving the second route.
