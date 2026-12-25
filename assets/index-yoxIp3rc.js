@@ -6,7 +6,7 @@ Track development of the tools in Project Manager. This roadmap describes the in
 ## 1. Shared house model\r
 - [x] Open the active working design from Project Manager using the same 2D and 3D previews as Designer.\r
 - [x] Show saved floors, walls, openings, finishes and assets. Use the floor's own reference alignment when available.\r
-- [x] Compare floor dimensions, opening counts and framing settings with entered sheet values. Flag unchecked and changed values. Tested on a Tenaya plan subset and selected structural notes from Tenaya and Packer.\r
+- [x] Compare floor dimensions, opening counts and framing settings with entered sheet values. Flag unchecked and changed values. Tested on selected sheets from two real plan sets.\r
 - [x] Save separate issued and field-confirmed as-built geometry, checks, revision references and punch lists. Plan images remain in the project.\r
 \r
 ## 2. Views and navigation\r
